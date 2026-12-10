@@ -1,7 +1,7 @@
 # Project Tracker
 
 **Project:** Wellness Companion  
-**Current phase:** Phase 2.2 — Document 05: Detailed Functional Requirements Specification (`DOC-05`)  
+**Current phase:** Phase 2.3 — Document 06: Non-Functional Requirements Specification (`DOC-06`)  
 **Product status:** Documentation in progress  
 **Last updated:** 2026-12-11
 
@@ -176,6 +176,31 @@ A phase must not be marked approved merely because its files exist; acceptance c
 7. **Deliverables:** `documentation/05-functional-requirements/` (6 files).
 8. **Remaining issues:**
    - Upstream pending decisions (`PD-001`, `PD-002`, `PD-006`) and `OI-003`–`OI-010` remain open.
+
+---
+
+## Phase 2.3 — Document 06: Non-Functional Requirements Specification (`DOC-06`)
+**Status:** Draft complete; pending review and approval
+
+1. **Objective:** Expand all 22 `DOC-04` parent NFRs into measurable, verifiable quality requirements, targets, test plans, traceability, and open technical dependencies.
+2. **Scope:** `documentation/06-non-functional-requirements/` (`README.md`, `DETAILED_NFR_CATALOGUE.md`, `QUALITY_TARGETS_REGISTER.md`, `NFR_VERIFICATION_AND_TEST_PLAN.md`, `NFR_TRACEABILITY_MATRIX.md`, `NFR_OPEN_ISSUES_AND_DEPENDENCIES.md`), `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+3. **Dependencies:** `DOC-04`, `DOC-05`, `PD-001`, `PD-002`, `PD-006`, `OI-003`–`OI-008`.
+4. **Tasks:**
+   - [x] Verify all 22 `DOC-04` parent `NFR-*` IDs
+   - [x] Decompose all 22 parents into 50 child `NFR-*-XXX.YY` requirements across 10 categories
+   - [x] Create `QUALITY_TARGETS_REGISTER.md` (`QT-001`–`QT-017`) separating proposed vs. mandatory vs. unspecified targets
+   - [x] Create `NFR_VERIFICATION_AND_TEST_PLAN.md`, `NFR_TRACEABILITY_MATRIX.md`, and `NFR_OPEN_ISSUES_AND_DEPENDENCIES.md`
+   - [x] Author 22-section `DOC-06` `README.md` and update `CHANGELOG.md` / `PROJECT_TRACKER.md`
+5. **Acceptance criteria:**
+   - [x] All 22 sections and 6 deliverables present
+   - [x] All 22 parent NFRs preserved; 0 orphaned NFRs; every child references its parent
+   - [x] Proposed targets explicitly labeled; privacy & security clearly distinguished; PPG remains conditional
+   - [x] No application code or technical configuration modified
+   - [ ] Stakeholder / Product Owner review and approval of `DOC-06`
+6. **Verification:** Structural, requirement-count, parent-child ID, and deliverable verification across all 6 files.
+7. **Deliverables:** `documentation/06-non-functional-requirements/` (6 files).
+8. **Remaining issues:**
+   - `NFR-OI-001`–`NFR-OI-007` (SQLite encryption/backup, min Android API, reference-device matrix, PPG thresholds, PO target approval, R3 languages, export format) remain open.
 
 ---
 

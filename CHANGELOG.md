@@ -28,3 +28,7 @@ All notable project changes should be recorded here.
   - Authored 21-section `DOC-05` specification in `documentation/05-functional-requirements/README.md` (`Draft`).
   - Decomposed all 42 parent FRs into 87 child FRs in `DETAILED_REQUIREMENTS_CATALOGUE.md`.
   - Created `USER_WORKFLOWS.md` (15 workflows), `VALIDATION_AND_ERROR_CATALOGUE.md` (14 cases), `FUNCTIONAL_TRACEABILITY_MATRIX.md`, and `FEATURE_BEHAVIOR_SPECIFICATIONS.md`.
+- **Phase 2.3 (`DOC-06` — Non-Functional Requirements Specification):**
+  - Authored 22-section `DOC-06` specification in `documentation/06-non-functional-requirements/README.md` (`Draft`).
+  - Decomposed all 22 parent NFRs into 50 child NFRs in `DETAILED_NFR_CATALOGUE.md`.
+  - Created `QUALITY_TARGETS_REGISTER.md` (`QT-001`–`QT-017`), `NFR_VERIFICATION_AND_TEST_PLAN.md`, `NFR_TRACEABILITY_MATRIX.md`, and `NFR_OPEN_ISSUES_AND_DEPENDENCIES.md` (`NFR-OI-001`–`007`).
