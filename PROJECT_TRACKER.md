@@ -1,0 +1,214 @@
+# Project Tracker
+
+**Project:** Wellness Companion  
+**Current phase:** Phase 2.2 — Document 05: Detailed Functional Requirements Specification (`DOC-05`)  
+**Product status:** Documentation in progress  
+**Last updated:** 2026-12-11
+
+---
+
+## Phase-Tracking Convention
+Every phase must document:
+1. **Objective**
+2. **Scope**
+3. **Dependencies**
+4. **Implementation or documentation tasks**
+5. **Acceptance criteria**
+6. **Verification**
+7. **Deliverables**
+8. **Remaining issues**
+
+A phase must not be marked approved merely because its files exist; acceptance criteria and verification must be satisfied.
+
+---
+
+## Phase 0 — Workspace Audit, Project Initialization & Engineering Standards
+**Status:** Completed pending user sign-off
+
+1. **Objective:** Inspect the workspace, validate the React Native / Expo / TypeScript foundation, establish engineering standards and project management baselines, and verify build/test tooling.
+2. **Scope:** Root workspace, configuration files, `app/` routes, `src/` structure, `modules/` placeholders, `documentation/` templates, and PM artifacts. No product feature implementation.
+3. **Dependencies:** Node.js v22 LTS, npm, Expo SDK 54 toolchain.
+4. **Tasks:**
+   - [x] Inspect entire workspace structure and git status
+   - [x] Audit React Native, Expo, TypeScript, ESLint, Jest, and SQLite configuration
+   - [x] Resolve `jest` / `@types/jest` / `babel-preset-expo` / `react-dom` compatibility issues (`ADR-004`)
+   - [x] Establish `ENGINEERING_STANDARDS.md`
+   - [x] Create `RISK_REGISTER.md` and update `DECISIONS.md`, `CHANGELOG.md`, `PROJECT_TRACKER.md`
+   - [x] Run `npm run typecheck`, `npm run lint`, `npm test -- --runInBand`, `npx expo install --check`, and `npx expo config --type public`
+5. **Acceptance criteria:**
+   - [x] Dependency installation completes without `ERESOLVE` errors
+   - [x] `npx expo install --check` reports compatible Expo SDK 54 dependencies
+   - [x] `typecheck`, `lint`, and `jest` pass
+   - [x] Engineering standards, risk register, and ADR-004 are documented
+   - [ ] User/stakeholder review and approval to proceed to Phase 1
+6. **Verification:** Verified via `npm run typecheck`, `npm run lint`, `npm test -- --runInBand`, `npx expo install --check`, and `npx expo config --type public`.
+7. **Deliverables:** Workspace Audit Report, Architecture & Dependency Report, `ENGINEERING_STANDARDS.md`, `RISK_REGISTER.md`, `DECISIONS.md` (`ADR-004`), `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+8. **Remaining issues:**
+   - No Git repository initialized yet (`git` CLI not available on PATH; `.git` absent).
+   - Placeholder app identifiers (`com.example.wellnesscompanion`) in `app.json`.
+   - Minor doc/route discrepancies noted in audit (`app/onboarding` vs `onboarding/index`, `PROJECT_STRUCTURE.md` listing `app/reminders/` & `app/insights/`, `README.md` pointing technical decisions to `documentation/decisions/DECISIONS.md`).
+
+---
+
+## Phase 1.1 — Document 01: Product Vision & Strategy (`DOC-01`)
+**Status:** Draft complete; pending Product Owner approval
+
+1. **Objective:** Define the complete product vision, strategy, target audience, 3-release scope, KPI framework, risks, and roadmap for Wellness Companion.
+2. **Scope:** `documentation/01-product-vision/README.md`, `documentation/decisions/DECISIONS.md`, `CHANGELOG.md`, `PROJECT_TRACKER.md`. Documentation only; no application code changes.
+3. **Dependencies:** Phase 0 foundation audit.
+4. **Tasks:**
+   - [x] Author all 18 sections of `DOC-01`
+   - [x] Separate confirmed decisions, hypotheses, assumptions, and pending decisions
+   - [x] Record `PD-001` and pending product decisions in `documentation/decisions/DECISIONS.md`
+   - [x] Update `CHANGELOG.md` and `PROJECT_TRACKER.md`
+5. **Acceptance criteria:**
+   - [x] All 18 required sections present and consistent with approved product decisions
+   - [x] No unsupported medical claims, invented market statistics, or fake completion claims
+   - [x] No source code, database, native module, or Expo config modifications
+   - [ ] Product Owner review and approval of `DOC-01`
+6. **Verification:** Manual structural and quality review of `DOC-01` and confirmation that no code/config files were modified.
+7. **Deliverables:** `documentation/01-product-vision/README.md`, updated `documentation/decisions/DECISIONS.md`, `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+8. **Remaining issues:**
+   - Pending Product Owner sign-off on `DOC-01` (`PD-001`), final product name, app identifiers, and proposed KPI targets.
+
+---
+
+## Phase 1.2 — Document 02: Market Research & Competitor Analysis (`DOC-02`)
+**Status:** Draft complete; pending Product Owner approval
+
+1. **Objective:** Investigate the competitive landscape, user sentiment, market gaps, ASO keyword strategy, and Pakistan/international opportunities using real web sources.
+2. **Scope:** `documentation/02-market-research/` (`README.md`, `COMPETITOR_MATRIX.md`, `ASO_KEYWORD_RESEARCH.md`, `RESEARCH_LIMITATIONS.md`), `documentation/research/SOURCES.md`, `documentation/decisions/DECISIONS.md`, `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+3. **Dependencies:** Phase 1.1 (`DOC-01`) strategic baseline (`PD-001` remains pending).
+4. **Tasks:**
+   - [x] Research 14 competitors and platform transitions (Google Fit -> Health Connect, Fitbit -> Google Health)
+   - [x] Document 10 detailed competitor profiles and 14-feature comparison matrix
+   - [x] Synthesize 34 public user review observations and 7 market gaps
+   - [x] Complete Google Play ASO keyword research and store listing blueprint
+   - [x] Assess Pakistan and international Android market opportunity
+   - [x] Update `SOURCES.md` (`SRC-001`–`SRC-018`) and record `PD-002` (pending approval)
+5. **Acceptance criteria:**
+   - [x] >= 12 competitors investigated and >= 8 detailed profiles completed
+   - [x] >= 30 user feedback observations recorded without fabrication
+   - [x] All claims grounded in `SOURCES.md` with access dates; no invented statistics
+   - [x] No application source code, database, native module, or Expo config modified
+   - [ ] Product Owner review and approval of `DOC-02` (`PD-002`)
+6. **Verification:** Structural and source-reference verification across all `DOC-02` deliverables.
+7. **Deliverables:** `documentation/02-market-research/README.md`, `COMPETITOR_MATRIX.md`, `ASO_KEYWORD_RESEARCH.md`, `RESEARCH_LIMITATIONS.md`, `documentation/research/SOURCES.md`.
+8. **Remaining issues:**
+   - Pending Product Owner sign-off on `DOC-01` (`PD-001`) and `DOC-02` (`PD-002`).
+   - Primary user research (Pakistan Urdu vs. English preference, older-adult prototype usability) and paid ASO search-volume checks remain open.
+
+---
+
+## Phase 1.3 — Document 03: Target Audience & User Personas (`DOC-03`)
+**Status:** Draft complete; pending Product Owner review
+
+1. **Objective:** Define the target audience, segmentation, 7 distinct persona hypotheses, JTBD, accessibility needs, and a practical user-research validation plan.
+2. **Scope:** `documentation/03-user-personas/` (`README.md`, `PERSONA_COMPARISON_MATRIX.md`, `JTBD_AND_USER_NEEDS.md`, `USER_RESEARCH_VALIDATION_PLAN.md`, `PERSONA_ASSUMPTIONS_REGISTER.md`), `documentation/research/SOURCES.md`, `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+3. **Dependencies:** Phase 1.1 (`DOC-01`) and Phase 1.2 (`DOC-02`) (`PD-001` & `PD-002` remain pending).
+4. **Tasks:**
+   - [x] Review `DOC-01`, `DOC-02`, and governance files
+   - [x] Research Android accessibility guidelines, older-adult mHealth barriers, and notification fatigue (`SRC-019`–`SRC-021`)
+   - [x] Author 18-section `DOC-03` with 7 distinct persona hypotheses (`P-01`–`P-07`)
+   - [x] Create supporting matrix, JTBD, validation plan, and assumptions register
+   - [x] Update `SOURCES.md`, `CHANGELOG.md`, and `PROJECT_TRACKER.md`
+5. **Acceptance criteria:**
+   - [x] All 18 sections and 4 supporting deliverables present
+   - [x] 6–8 distinct personas documented with explicit evidence/validation status
+   - [x] No fabricated interviews, survey responses, or user quotations
+   - [x] Consistent with `DOC-01`, `DOC-02`, and pending decisions (`PD-001`, `PD-002`)
+   - [x] No application code or configuration files modified
+   - [ ] Product Owner review and approval of `DOC-03`
+6. **Verification:** Structural, link, and consistency verification across `DOC-03` and supporting files.
+7. **Deliverables:** `documentation/03-user-personas/README.md`, `PERSONA_COMPARISON_MATRIX.md`, `JTBD_AND_USER_NEEDS.md`, `USER_RESEARCH_VALIDATION_PLAN.md`, `PERSONA_ASSUMPTIONS_REGISTER.md`, updated `SOURCES.md`.
+8. **Remaining issues:**
+   - Pending Product Owner sign-off on `DOC-01`, `DOC-02`, and `DOC-03`.
+   - Exploratory interviews, survey, and prototype usability tests in `USER_RESEARCH_VALIDATION_PLAN.md` not yet executed.
+
+---
+
+## Phase 2.1 — Document 04: Software Requirements Specification (`DOC-04`)
+**Status:** Draft complete; pending review and approval
+
+1. **Objective:** Convert `DOC-01`, `DOC-02`, and `DOC-03` into a testable, implementation-ready Software Requirements Specification (`DOC-04`).
+2. **Scope:** `documentation/04-srs/` (`README.md`, `FUNCTIONAL_REQUIREMENTS.md`, `NON_FUNCTIONAL_REQUIREMENTS.md`, `REQUIREMENTS_TRACEABILITY_MATRIX.md`, `ASSUMPTIONS_CONSTRAINTS_DEPENDENCIES.md`, `OPEN_ISSUES_AND_DECISIONS.md`), `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+3. **Dependencies:** `DOC-01` (`PD-001` pending), `DOC-02` (`PD-002` pending), `DOC-03`.
+4. **Tasks:**
+   - [x] Author 17-section main SRS (`README.md`)
+   - [x] Author 42 Functional Requirements (`FR-*`) across 11 modules and 12 Business / 5 Validation rules
+   - [x] Author 22 Non-Functional Requirements (`NFR-*`) across 10 categories
+   - [x] Build end-to-end Traceability Matrix (`OBJ-*`, `P-*`, `JTBD-*` -> `FR-*`, `NFR-*`)
+   - [x] Register Assumptions, Constraints, Dependencies, Risk links, and Open Issues (`OI-001`–`OI-010`)
+   - [x] Update `CHANGELOG.md` and `PROJECT_TRACKER.md`
+5. **Acceptance criteria:**
+   - [x] All 17 sections and 6 SRS deliverables present
+   - [x] Every `Must` requirement has a unique ID, acceptance criteria, and verification method
+   - [x] PPG gated behind validation (`PD-002`, `RSK-001`); no diagnostic claims; pending decisions preserved
+   - [x] No application code or technical configuration modified
+   - [ ] Stakeholder / Product Owner review and approval of `DOC-04`
+6. **Verification:** Structural, ID-consistency, and file-completeness verification across all 6 SRS files.
+7. **Deliverables:** `documentation/04-srs/README.md`, `FUNCTIONAL_REQUIREMENTS.md`, `NON_FUNCTIONAL_REQUIREMENTS.md`, `REQUIREMENTS_TRACEABILITY_MATRIX.md`, `ASSUMPTIONS_CONSTRAINTS_DEPENDENCIES.md`, `OPEN_ISSUES_AND_DECISIONS.md`.
+8. **Remaining issues:**
+   - Open issues `OI-001`–`OI-010` (including `PD-001`, `PD-002`, `PD-006`, min Android API, SQLite encryption, PPG validation protocol).
+
+---
+
+## Phase 2.2 — Document 05: Detailed Functional Requirements (`DOC-05`)
+**Status:** Draft complete; pending review and approval
+
+1. **Objective:** Expand all 42 `DOC-04` parent functional requirements into detailed, testable child requirements, workflows, validation rules, and state specifications.
+2. **Scope:** `documentation/05-functional-requirements/` (`README.md`, `DETAILED_REQUIREMENTS_CATALOGUE.md`, `USER_WORKFLOWS.md`, `VALIDATION_AND_ERROR_CATALOGUE.md`, `FUNCTIONAL_TRACEABILITY_MATRIX.md`, `FEATURE_BEHAVIOR_SPECIFICATIONS.md`), `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+3. **Dependencies:** `DOC-04` SRS (`Draft`), `PD-001`, `PD-002`, `PD-006`, `OI-001`–`OI-010`.
+4. **Tasks:**
+   - [x] Verify all 42 `DOC-04` parent `FR-*` IDs
+   - [x] Decompose all 42 parents into 87 child `FR-*-XXX.YY` requirements
+   - [x] Document 15 end-to-end workflows (`WF-01`–`WF-15`) with Mermaid overview
+   - [x] Document 14 validation/error cases (`VAL-ERR-001`–`014`) and feature state matrix
+   - [x] Complete `FUNCTIONAL_TRACEABILITY_MATRIX.md` and 21-section `README.md`
+   - [x] Update `CHANGELOG.md` and `PROJECT_TRACKER.md`
+5. **Acceptance criteria:**
+   - [x] All 21 sections and 6 deliverables present
+   - [x] All 42 parent FRs preserved; 0 orphaned requirements; every child references its parent
+   - [x] Offline, permission denial/recovery, sensor limits, and conditional PPG gating explicit
+   - [x] No application code or technical configuration modified
+   - [ ] Stakeholder / Product Owner review and approval of `DOC-05`
+6. **Verification:** Structural, requirement-count, parent-child ID, and workflow-count verification across all 6 files.
+7. **Deliverables:** `documentation/05-functional-requirements/` (6 files).
+8. **Remaining issues:**
+   - Upstream pending decisions (`PD-001`, `PD-002`, `PD-006`) and `OI-003`–`OI-010` remain open.
+
+---
+
+## Milestones
+- [ ] Phase 1: Confirm product vision and scope (`DOC-01`)
+- [ ] Complete market and competitor research (`DOC-02`)
+- [ ] Approve SRS and acceptance criteria (`DOC-04`)
+- [ ] Approve user journeys and information architecture (`DOC-08`, `DOC-09`)
+- [ ] Approve UI design system and Figma prototype (`DOC-10`)
+- [ ] Approve technical architecture (`DOC-12`)
+- [ ] Validate step sensor feasibility on target Android devices
+- [ ] Validate camera PPG feasibility and reference protocol
+- [ ] Implement MVP foundation
+- [ ] Complete QA and release readiness
+
+## Current known decisions
+- Android first; keep iOS architecture possible.
+- React Native + Expo + TypeScript (`ADR-001`).
+- Local-first SQLite storage; no mandatory account (`ADR-002`).
+- Free product; no advertisements.
+- Health/wellness positioning, not diagnosis (`ADR-003`).
+- Expo SDK 54 dependency alignment for Jest, Babel, and React DOM (`ADR-004`).
+
+## Blockers / open decisions
+- Git repository initialization (requires user authorization and `git` CLI)
+- Final product name and app identifier
+- Supported Android minimum version and device matrix
+- Expo SDK and dependency versions to lock after compatibility review
+- Native sensor implementation approach
+- Camera frame-processing implementation and validation protocol
+- Data encryption implementation and threat model
+- Localization priorities and language rollout
+- Legal/privacy review for launch markets
+
+## Update rule
+Update this file whenever a milestone is completed, a blocker changes, or a major decision is made.

@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Wellness Companion",
+    "slug": "wellness-companion",
+    "scheme": "wellnesscompanion",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.example.wellnesscompanion"
+    },
+    "android": {
+      "package": "com.example.wellnesscompanion",
+      "adaptiveIcon": {
+        "backgroundColor": "#F6F4EC"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-notifications"
+    ]
+  }
+}
