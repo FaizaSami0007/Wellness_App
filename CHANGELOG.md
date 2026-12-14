@@ -32,3 +32,8 @@ All notable project changes should be recorded here.
   - Authored 22-section `DOC-06` specification in `documentation/06-non-functional-requirements/README.md` (`Draft`).
   - Decomposed all 22 parent NFRs into 50 child NFRs in `DETAILED_NFR_CATALOGUE.md`.
   - Created `QUALITY_TARGETS_REGISTER.md` (`QT-001`–`QT-017`), `NFR_VERIFICATION_AND_TEST_PLAN.md`, `NFR_TRACEABILITY_MATRIX.md`, and `NFR_OPEN_ISSUES_AND_DEPENDENCIES.md` (`NFR-OI-001`–`007`).
+- **Phase 2.4 (`DOC-07` — User Stories & Acceptance Criteria):**
+  - Authored `DOC-07` specification in `documentation/07-user-stories/README.md` (`Draft`).
+  - Created `USER_STORIES_CATALOGUE.md` (40 stories: 32 R1, 3 Conditional PPG, 5 Deferred R2/R3), `ACCEPTANCE_CRITERIA_CATALOGUE.md` (38 Given/When/Then scenarios), `USER_STORY_MAP.md`, `ACCEPTANCE_TEST_SCENARIOS.md` (35 planned tests), `STORY_DEPENDENCIES_AND_PRIORITIZATION.md`, and `REQUIREMENTS_TO_STORIES_TRACEABILITY.md`.
+- **Phase 3.1 (`DOC-08` — Information Architecture):**
+  - Authored 9-file Information Architecture specification in `documentation/08-information-architecture/` (`Draft`): 4-tab primary navigation, 28 screens (`15` R1, `4` R1-Gated PPG, `6` R2, `3` R3), 16 navigation flows, route matrix, terminology standards, full traceability, and `IA-OI-001`–`004`.

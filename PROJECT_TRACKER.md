@@ -1,9 +1,9 @@
 # Project Tracker
 
 **Project:** Wellness Companion  
-**Current phase:** Phase 2.3 — Document 06: Non-Functional Requirements Specification (`DOC-06`)  
+**Current phase:** Phase 3.1 — Document 08: Information Architecture (`DOC-08`)  
 **Product status:** Documentation in progress  
-**Last updated:** 2026-12-11
+**Last updated:** 2026-12-14
 
 ---
 
@@ -201,6 +201,56 @@ A phase must not be marked approved merely because its files exist; acceptance c
 7. **Deliverables:** `documentation/06-non-functional-requirements/` (6 files).
 8. **Remaining issues:**
    - `NFR-OI-001`–`NFR-OI-007` (SQLite encryption/backup, min Android API, reference-device matrix, PPG thresholds, PO target approval, R3 languages, export format) remain open.
+
+---
+
+## Phase 2.4 — Document 07: User Stories & Acceptance Criteria (`DOC-07`)
+**Status:** Draft complete; pending review and approval
+
+1. **Objective:** Translate `DOC-01`–`DOC-06` into INVEST-evaluated user stories, Given/When/Then acceptance criteria, story map, planned acceptance tests, and end-to-end traceability.
+2. **Scope:** `documentation/07-user-stories/` (7 files), `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+3. **Dependencies:** `DOC-04`, `DOC-05`, `DOC-06`, `PD-001`, `PD-002`, `PD-006`, `OI-003`–`OI-010`.
+4. **Tasks:**
+   - [x] Author 40 user stories (32 R1, 3 Conditional PPG, 5 Deferred R2/R3)
+   - [x] Write 38 Given/When/Then acceptance criteria (`AC-*`)
+   - [x] Create `USER_STORY_MAP.md` and `STORY_DEPENDENCIES_AND_PRIORITIZATION.md`
+   - [x] Document 35 planned acceptance tests (`AT-*`) in `ACCEPTANCE_TEST_SCENARIOS.md`
+   - [x] Complete `REQUIREMENTS_TO_STORIES_TRACEABILITY.md`, `README.md`, `CHANGELOG.md`, and `PROJECT_TRACKER.md`
+5. **Acceptance criteria:**
+   - [x] All 7 deliverables present with unique Story, AC, and AT IDs
+   - [x] R1 boundaries preserved; PPG remains Conditional; R2/R3 remain Deferred
+   - [x] All `Must` R1 requirements mapped with zero orphaned stories or tests
+   - [x] No application code or technical configuration modified
+   - [ ] Product Owner & QA review and approval of `DOC-07`
+6. **Verification:** Structural, ID-count, and deliverable verification across all 7 files.
+7. **Deliverables:** `documentation/07-user-stories/` (7 files).
+8. **Remaining issues:**
+   - Pending Product Owner sign-off on `DOC-01`–`DOC-07`, `PD-001`, `PD-002`, `PD-006`, and open technical issues (`OI-003`–`OI-010`).
+
+---
+
+## Phase 3.1 — Document 08: Information Architecture (`DOC-08`)
+**Status:** Draft complete; pending review and approval
+
+1. **Objective:** Define the application sitemap, navigation model, 28-screen inventory, dashboard content hierarchy, 16 user navigation flows, route matrix, traceability, and open IA issues.
+2. **Scope:** `documentation/08-information-architecture/` (9 files), `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+3. **Dependencies:** `DOC-01`–`DOC-07`, `PD-001`, `PD-002`, `PD-006`.
+4. **Tasks:**
+   - [x] Define 4-tab primary navigation (`Home`, `Water`, `Routines`, `History`) and secondary stack/modal hierarchy
+   - [x] Author 3 Mermaid sitemaps (R1, Conditional PPG, Deferred R2/R3)
+   - [x] Build 28-screen inventory (`15` R1, `4` R1-Gated, `6` R2, `3` R3) and 28-route matrix
+   - [x] Document 16 navigation flows, dashboard content hierarchy, and terminology standards
+   - [x] Complete `IA_VALIDATION_AND_TRACEABILITY.md` (40 stories mapped) and `IA_OPEN_ISSUES_AND_DECISIONS.md` (`IA-OI-001`–`004`)
+   - [x] Update `CHANGELOG.md` and `PROJECT_TRACKER.md`
+5. **Acceptance criteria:**
+   - [x] All 9 deliverables present in `Draft` status with unique `SCR-*` IDs
+   - [x] `29/29` R1 `Must` stories covered; zero orphan screens; PPG gated; R2/R3 separated
+   - [x] No application code or technical configuration modified
+   - [ ] Product Owner & UX review and approval of `DOC-08` (`IA-OI-001`–`004`)
+6. **Verification:** Structural, ID-uniqueness, route-count, and traceability verification across all 9 files.
+7. **Deliverables:** `documentation/08-information-architecture/` (9 files).
+8. **Remaining issues:**
+   - `IA-OI-001` (Tab 4 `History` vs. scaffold `Insights`), `IA-OI-002` (Home Pulse card visibility while PPG gated), `IA-OI-003` (notification tap routing), `IA-OI-004` (`app/_layout.tsx` route naming reconciliation in `DOC-12`), plus pending `PD-001`, `PD-002`, `PD-006`.
 
 ---
 
