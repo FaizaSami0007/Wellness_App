@@ -1,7 +1,7 @@
 # Project Tracker
 
 **Project:** Wellness Companion  
-**Current phase:** Phase 3.1 — Document 08: Information Architecture (`DOC-08`)  
+**Current phase:** Phase 3.3 — Document 10: UI/UX Design System (`DOC-10`)  
 **Product status:** Documentation in progress  
 **Last updated:** 2026-12-14
 
@@ -251,6 +251,55 @@ A phase must not be marked approved merely because its files exist; acceptance c
 7. **Deliverables:** `documentation/08-information-architecture/` (9 files).
 8. **Remaining issues:**
    - `IA-OI-001` (Tab 4 `History` vs. scaffold `Insights`), `IA-OI-002` (Home Pulse card visibility while PPG gated), `IA-OI-003` (notification tap routing), `IA-OI-004` (`app/_layout.tsx` route naming reconciliation in `DOC-12`), plus pending `PD-001`, `PD-002`, `PD-006`.
+
+---
+
+## Phase 3.2 — Document 09: User Journeys & Screen-by-Screen Workflows (`DOC-09`)
+**Status:** Draft complete; pending review and approval
+
+1. **Objective:** Translate `DOC-01`–`DOC-08` into end-to-end user journeys, screen-by-screen actions, interaction/feedback rules, validation/error flows, permission lifecycles, empty/offline/error states, and destructive-action safeguards.
+2. **Scope:** `documentation/09-user-workflows/` (10 files), `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+3. **Dependencies:** `DOC-01`–`DOC-08`, `PD-001`, `PD-002`, `PD-006`, `IA-OI-001`–`004`.
+4. **Tasks:**
+   - [x] Author 20 user journeys (`18` R1, `2` Conditional R1-Gated PPG) with Mermaid diagrams
+   - [x] Specify 15 R1 screen workflows + 4 Conditional PPG screens + R2/R3 deferrals
+   - [x] Document interaction/feedback rules, 13 validation/error flows, 3 permission lifecycles, 8 screen-state rows, and destructive-action safety
+   - [x] Complete `WORKFLOW_TRACEABILITY_MATRIX.md` and `WORKFLOW_OPEN_ISSUES_AND_DECISIONS.md` (`WF-OI-001`–`004`)
+   - [x] Update `CHANGELOG.md` and `PROJECT_TRACKER.md`
+5. **Acceptance criteria:**
+   - [x] All 10 deliverables present in `Draft` status with unique `UJ-*` and `ACT-*` IDs
+   - [x] `29/29` R1 `Must` stories covered; PPG gated; R2/R3 deferred; destructive actions Cancel-first
+   - [x] No application code or technical configuration modified
+   - [ ] Product Owner & UX review and approval of `DOC-09`
+6. **Verification:** Structural, ID-uniqueness, action-count, and traceability verification across all 10 files.
+7. **Deliverables:** `documentation/09-user-workflows/` (10 files).
+8. **Remaining issues:**
+   - `WF-OI-001` (2 proposed error cases for `DOC-05`), `WF-OI-002` (notification tap routing), `WF-OI-003` (debounce/Undo timing), `WF-OI-004` (upstream pending decisions).
+
+---
+
+## Phase 3.3 — Document 10: UI/UX Design System (`DOC-10`)
+**Status:** Draft complete; pending review and approval
+
+1. **Objective:** Define the visual identity, design principles, color/typography/spacing/motion tokens, 20 reusable components, accessibility rules, and screen-specific guidelines for Wellness Companion.
+2. **Scope:** `documentation/10-ui-ux-design/` (13 files), `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+3. **Dependencies:** `DOC-01`–`DOC-09`, `PD-001`, `PD-002`, `PD-006`, `IA-OI-001`–`004`.
+4. **Tasks:**
+   - [x] Calculate WCAG 2.1/2.2 contrast ratios on established palette and document AA remediations (`DES-OI-002`)
+   - [x] Define 6 design principles, 20 color tokens, 11 typography tokens, 9 spacing/radius tokens, and 6 motion specs
+   - [x] Specify 20 reusable components (`CMP-*`), iconography, accessibility checklist, and RN token mapping
+   - [x] Author screen design guidelines for all 15 R1 screens, 4 gated PPG screens, and R2/R3 deferrals
+   - [x] Complete traceability and `DES-OI-001`–`006`, plus update `CHANGELOG.md` and `PROJECT_TRACKER.md`
+5. **Acceptance criteria:**
+   - [x] All 13 deliverables present in `Draft` status with unique `DP-*` and `CMP-*` IDs
+   - [x] Established palette preserved; contrast failures documented honestly with proposed fixes
+   - [x] `48dp+` targets, `200%` font scaling, TalkBack, PPG gating, and R2/R3 separation enforced
+   - [x] No application code, theme files, or `package.json` modified
+   - [ ] Product Owner & Design review and approval of `DOC-10` (`DES-OI-001`–`006`)
+6. **Verification:** Structural, token/component-count, contrast-calculation, and deliverable verification across all 13 files.
+7. **Deliverables:** `documentation/10-ui-ux-design/` (13 files).
+8. **Remaining issues:**
+   - `DES-OI-001` (System vs. Inter font), `DES-OI-002` (WCAG AA hex updates to `src/theme/colors.ts`), `DES-OI-003` (light-first vs. dark mode), `DES-OI-004` (icon library), `DES-OI-005` (custom primitives vs. UI kit), `DES-OI-006` (upstream pending decisions).
 
 ---
 
