@@ -1,8 +1,8 @@
 # Project Tracker
 
 **Project:** Wellness Companion  
-**Current phase:** Phase 7.0 — Master Governance Audit & Implementation Readiness Gate (`DOC-18`)  
-**Product status:** Conditionally Ready for Stage 1 Implementation (`Draft` — awaiting Group 1 PO/Tech Lead decisions)  
+**Current phase:** Phase 7.1 — Product Governance & Decision Resolution (`DOC-19`)  
+**Product status:** Group 1 Baseline Approved (`2026-12-16`) — Ready for Stage 1 Implementation & Feasibility Prototype  
 **Last updated:** 2026-12-16
 
 ---
@@ -439,6 +439,25 @@ A phase must not be marked approved merely because its files exist; acceptance c
 8. **Remaining issues:**
    - **Critical Group 1 Blockers:** `PD-001`, `PD-002`, `OI-003`, `OI-005`, `ARCH-OI-002`, `DES-OI-002`.
    - **Recommended next activity:** Product Owner sign-off on Group 1 decisions, then execute First Feasibility Prototype (`DOC18-07`: Expo SDK 54 Custom Android Dev Build + `TYPE_STEP_COUNTER` probe).
+
+---
+
+### Phase 7.1 — Product Governance & Decision Resolution (`DOC-19`) — `Draft / Pending Product Owner Approval`
+
+1. **Objective:** Prepare a concise, option-analyzed decision-resolution package for the 6 Group 1 blockers (`PD-001`, `PD-002`, `OI-003`, `OI-005`, `ARCH-OI-002`, `DES-OI-002`) without silently approving any decision.
+2. **Scope:** 6 deliverables in `documentation/19-product-owner-decisions/`. Decision preparation only; zero source, config, theme, schema, or Git-history changes.
+3. **Dependencies:** `DOC-01`–`DOC-18`, `src/theme/colors.ts`, `app.json`, `package.json`.
+4. **Documentation tasks:**
+   - Author `README.md` and 5 decision briefs (`PD-001`, `PD-002`, `OI-003`/`OI-005`, `ARCH-OI-002`, `DES-OI-002`).
+   - Recalculate exact WCAG 2.1 contrast ratios for `src/theme/colors.ts` and proposed replacements.
+   - Update `CHANGELOG.md` and `PROJECT_TRACKER.md`.
+5. **Acceptance criteria:** All 6 `DOC-19` files authored in `Draft` status; zero decisions marked `Approved`; Expo SDK 54 preserved; zero source/config/Git changes.
+6. **Verification:** 6-file deliverable, `Draft`-status, WCAG math, and read-only `git status` audit.
+7. **Deliverables:** `documentation/19-product-owner-decisions/` (6 files).
+8. **Remaining issues:**
+   - **Approved (`2026-12-16`):** `PD-001`, `PD-002`, `OI-003`, `OI-005`, `ARCH-OI-002`, `DES-OI-002`.
+   - **Remaining Pre-Test / Pre-Release Decisions:** `OI-006` (export format), `OI-008` (device matrix), `OI-010` (R1 symptoms), `PD-006` (commercial name & package ID), `SEC-OI-003`–`006`, `OI-007` (PPG validation).
+   - **Next Authorized Activity:** Stage 1 Engineering Foundation (`DOC18-06`) & First Feasibility Prototype (`DOC18-07`), awaiting user go-ahead.
 
 ---
 
