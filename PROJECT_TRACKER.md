@@ -1,9 +1,9 @@
 # Project Tracker
 
 **Project:** Wellness Companion  
-**Current phase:** Phase 3.3 — Document 10: UI/UX Design System (`DOC-10`)  
+**Current phase:** Phase 3.4 — Document 11: Accessibility & Usability Specification (`DOC-11`)  
 **Product status:** Documentation in progress  
-**Last updated:** 2026-12-14
+**Last updated:** 2026-12-15
 
 ---
 
@@ -300,6 +300,30 @@ A phase must not be marked approved merely because its files exist; acceptance c
 7. **Deliverables:** `documentation/10-ui-ux-design/` (13 files).
 8. **Remaining issues:**
    - `DES-OI-001` (System vs. Inter font), `DES-OI-002` (WCAG AA hex updates to `src/theme/colors.ts`), `DES-OI-003` (light-first vs. dark mode), `DES-OI-004` (icon library), `DES-OI-005` (custom primitives vs. UI kit), `DES-OI-006` (upstream pending decisions).
+
+---
+
+## Phase 3.4 — Document 11: Accessibility & Usability Specification (`DOC-11`)
+**Status:** Draft complete; pending review and approval
+
+1. **Objective:** Define measurable accessibility requirements, HCI usability heuristics, screen-reader/motor/cognitive/dynamic-text/motion rules, test plans, and acceptance criteria.
+2. **Scope:** `documentation/11-accessibility/` (15 files), `CHANGELOG.md`, `PROJECT_TRACKER.md`.
+3. **Dependencies:** `DOC-01`–`DOC-10`, `PD-001`, `PD-002`, `PD-006`, `DES-OI-001`–`006`.
+4. **Tasks:**
+   - [x] Author 24 accessibility requirements (`14` existing `DOC-06` + `10` proposed)
+   - [x] Re-audit WCAG AA contrast calculations and non-color visual cues
+   - [x] Specify TalkBack/VoiceOver semantics, motor (`48dp+`), cognitive, dynamic text (`200%`), and motion rules
+   - [x] Complete 15 R1 + 4 gated PPG screen matrix, 10 heuristics, 13-task usability plan (`UT-01`–`13`), 15 test cases (`A11Y-TC-001`–`015`), and 18 acceptance criteria (`A11Y-AC-001`–`018`)
+   - [x] Complete traceability, `A11Y-OI-001`–`005`, `CHANGELOG.md`, and `PROJECT_TRACKER.md`
+5. **Acceptance criteria:**
+   - [x] All 15 deliverables present in `Draft` status with unique `A11Y-*`, `A11Y-AC-*`, `A11Y-TC-*`, `UT-*` IDs
+   - [x] Existing vs. proposed requirements separated; zero unexecuted compliance claims
+   - [x] No application code, theme files, or `package.json` modified
+   - [ ] Product Owner, Design & QA review and approval of `DOC-11` (`A11Y-OI-001`–`005`)
+6. **Verification:** Structural, ID-count, contrast-audit, and deliverable verification across all 15 files.
+7. **Deliverables:** `documentation/11-accessibility/` (15 files).
+8. **Remaining issues:**
+   - `A11Y-OI-001` (`DES-OI-002` contrast fixes), `A11Y-OI-002` (font & dark mode), `A11Y-OI-003` (approval of 10 proposed `A11Y-*` & 8 `A11Y-AC-*`), `A11Y-OI-004` (physical TalkBack devices & recruitment), `A11Y-OI-005` (iOS VoiceOver parity).
 
 ---
 
