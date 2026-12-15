@@ -1,7 +1,7 @@
 # Project Tracker
 
 **Project:** Wellness Companion  
-**Current phase:** Phase 4.3 — Document 14: Sensor Processing & Health Algorithms (`DOC-14`)  
+**Current phase:** Phase 5.1 — Document 15: Privacy, Security & Compliance (`DOC-15`)  
 **Product status:** Documentation in progress  
 **Last updated:** 2026-12-15
 
@@ -373,6 +373,22 @@ A phase must not be marked approved merely because its files exist; acceptance c
 7. **Deliverables:** `documentation/14-sensor-processing/` (16 files).
 8. **Remaining issues:**
    - `SEN-OI-001`–`006`, `PD-001`, `PD-002`, `PD-006`, and prior open issues (`OI-003`–`010`, `ARCH-OI-001`–`008`, `DB-OI-001`–`006`).
+
+---
+
+### Phase 5.1 — Document 15: Privacy, Security & Compliance (`DOC-15`) — `Draft / Pending Review`
+
+1. **Objective:** Produce a comprehensive, evidence-based Privacy, Security & Compliance specification (`DOC-15`) covering data classification, STRIDE threat modeling, SQLite encryption/backup options, permissions, PPG privacy, security testing, and legal/Google Play compliance research.
+2. **Scope:** 18 deliverables in `documentation/15-privacy-security-compliance/` (`DOC15-01`–`DOC15-18`). Documentation-only; no encryption, backup, auth, telemetry, or code changes.
+3. **Dependencies:** `DOC-01`–`DOC-14`, `SECURITY.md`, `PRIVACY_NOTES.md`, `.github/workflows/ci.yml`, `.gitignore`, official MoITT/FTC/Google Play/Android/Expo sources.
+4. **Documentation tasks:**
+   - Author `README.md` (`DOC15-01`) and 17 supporting privacy/security/compliance specifications (`DOC15-02`–`DOC15-18`).
+   - Update `CHANGELOG.md` and `PROJECT_TRACKER.md`.
+5. **Acceptance criteria:** All 18 `DOC-15` files authored in `Draft` status; `OI-005`/`OI-006`/`PD-002` preserved unresolved; zero unverified encryption/compliance claims; zero source/config/dependency/Git-history changes.
+6. **Verification:** 18-file deliverable, `Draft`-status, Mermaid, ADR, open-issue, and read-only `git status` audit.
+7. **Deliverables:** `documentation/15-privacy-security-compliance/` (18 files).
+8. **Remaining issues:**
+   - `SEC-OI-001`–`007`, `PD-001`, `PD-002`, `PD-006`, and prior open issues (`OI-003`–`010`, `ARCH-OI-001`–`008`, `DB-OI-001`–`006`, `SEN-OI-001`–`006`).
 
 ---
 
