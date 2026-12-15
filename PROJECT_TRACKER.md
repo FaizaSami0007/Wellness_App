@@ -1,9 +1,9 @@
 # Project Tracker
 
 **Project:** Wellness Companion  
-**Current phase:** Phase 5.1 — Document 15: Privacy, Security & Compliance (`DOC-15`)  
+**Current phase:** Phase 5.2 — Document 16: Engineering Quality, Testing & Release Strategy (`DOC-16`)  
 **Product status:** Documentation in progress  
-**Last updated:** 2026-12-15
+**Last updated:** 2026-12-16
 
 ---
 
@@ -389,6 +389,22 @@ A phase must not be marked approved merely because its files exist; acceptance c
 7. **Deliverables:** `documentation/15-privacy-security-compliance/` (18 files).
 8. **Remaining issues:**
    - `SEC-OI-001`–`007`, `PD-001`, `PD-002`, `PD-006`, and prior open issues (`OI-003`–`010`, `ARCH-OI-001`–`008`, `DB-OI-001`–`006`, `SEN-OI-001`–`006`).
+
+---
+
+### Phase 5.2 — Document 16: Engineering Quality, Testing & Release Strategy (`DOC-16`) — `Draft / Pending Review`
+
+1. **Objective:** Define a practical, risk-based QA, testing, Android compatibility, CI/CD, and Go/No-Go release strategy (`DOC-16`) grounded in `DOC-01`–`DOC-15` and verified repository CI/scripts.
+2. **Scope:** 18 deliverables in `documentation/16-testing-and-release/` (`DOC16-01`–`DOC16-18`). Documentation-only; no source, CI, Jest, ESLint, or dependency changes.
+3. **Dependencies:** `DOC-01`–`DOC-15`, `package.json`, `.github/workflows/ci.yml`, `RELEASE_CHECKLIST.md`, `RISK_REGISTER.md`.
+4. **Documentation tasks:**
+   - Author `README.md` (`DOC16-01`) and 17 supporting QA/testing/release specifications (`DOC16-02`–`DOC16-18`).
+   - Update `CHANGELOG.md` and `PROJECT_TRACKER.md`.
+5. **Acceptance criteria:** All 18 `DOC-16` files authored in `Draft` status; all unexecuted tests marked `Not Tested`; Expo SDK 54 preserved; `PD-001`/`PD-002`/`PD-006` preserved; zero code/CI/Git-history changes.
+6. **Verification:** 18-file deliverable, `Draft`-status, Mermaid, coverage-gap, and read-only `git status` audit.
+7. **Deliverables:** `documentation/16-testing-and-release/` (18 files).
+8. **Remaining issues:**
+   - `GAP-01`–`04`, `REL-RSK-01`–`06`, `PD-001`, `PD-002`, `PD-006`, and prior open issues (`OI-003`–`010`, `ARCH-OI-*`, `DB-OI-*`, `SEN-OI-*`, `SEC-OI-*`).
 
 ---
 
