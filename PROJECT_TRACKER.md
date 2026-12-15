@@ -1,8 +1,8 @@
 # Project Tracker
 
 **Project:** Wellness Companion  
-**Current phase:** Phase 5.2 — Document 16: Engineering Quality, Testing & Release Strategy (`DOC-16`)  
-**Product status:** Documentation in progress  
+**Current phase:** Phase 6.1 — Document 17: Deployment, ASO, Maintenance & Growth (`DOC-17`)  
+**Product status:** Documentation foundation complete (`Draft` — awaiting PO/Governance review)  
 **Last updated:** 2026-12-16
 
 ---
@@ -405,6 +405,23 @@ A phase must not be marked approved merely because its files exist; acceptance c
 7. **Deliverables:** `documentation/16-testing-and-release/` (18 files).
 8. **Remaining issues:**
    - `GAP-01`–`04`, `REL-RSK-01`–`06`, `PD-001`, `PD-002`, `PD-006`, and prior open issues (`OI-003`–`010`, `ARCH-OI-*`, `DB-OI-*`, `SEN-OI-*`, `SEC-OI-*`).
+
+---
+
+### Phase 6.1 — Document 17: Deployment, ASO, Maintenance & Growth (`DOC-17`) — `Draft / Pending Review`
+
+1. **Objective:** Complete the pre-implementation documentation foundation with a practical Deployment, ASO, Maintenance & Growth specification (`DOC-17`) grounded in `DOC-01`–`DOC-16` and current Google Play Console policies.
+2. **Scope:** 18 deliverables in `documentation/17-deployment-aso-maintenance-growth/` (`DOC17-01`–`DOC17-18`). Documentation-only; no source, CI, EAS, signing, or dependency changes.
+3. **Dependencies:** `DOC-01`–`DOC-16`, `package.json`, `app.json`, `.github/workflows/ci.yml`, official Google Play / Android Developers sources (`SRC-GP-002`–`004`).
+4. **Documentation tasks:**
+   - Author `README.md` (`DOC17-01`) and 17 supporting deployment/ASO/maintenance/growth specifications (`DOC17-02`–`DOC17-18`).
+   - Update `CHANGELOG.md` and `PROJECT_TRACKER.md`.
+5. **Acceptance criteria:** All 18 `DOC-17` files authored in `Draft` status; Expo SDK 54 preserved; `PD-001`/`PD-002`/`PD-006` preserved; zero unverified production-readiness claims; zero code/config/Git-history changes.
+6. **Verification:** 18-file deliverable, `Draft`-status, Mermaid, launch-risk, and read-only `git status` audit.
+7. **Deliverables:** `documentation/17-deployment-aso-maintenance-growth/` (18 files).
+8. **Remaining issues:**
+   - `LCH-RSK-01`–`07`, `PD-001`, `PD-002`, `PD-006`, `OI-003`–`010`, `ARCH-OI-*`, `DB-OI-*`, `SEN-OI-*`, `SEC-OI-*`, `GAP-01`–`04`.
+   - **Recommended next activity:** Product Owner & Engineering review/sign-off of pending governance decisions, followed by Feasibility Prototyping & Phase 5 Implementation Planning.
 
 ---
 
