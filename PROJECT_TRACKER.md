@@ -1,7 +1,7 @@
 # Project Tracker
 
 **Project:** Wellness Companion  
-**Current phase:** Phase 3.4 — Document 11: Accessibility & Usability Specification (`DOC-11`)  
+**Current phase:** Phase 4.2 — Document 13: Database Design & Data Dictionary (`DOC-13`)  
 **Product status:** Documentation in progress  
 **Last updated:** 2026-12-15
 
@@ -324,6 +324,39 @@ A phase must not be marked approved merely because its files exist; acceptance c
 7. **Deliverables:** `documentation/11-accessibility/` (15 files).
 8. **Remaining issues:**
    - `A11Y-OI-001` (`DES-OI-002` contrast fixes), `A11Y-OI-002` (font & dark mode), `A11Y-OI-003` (approval of 10 proposed `A11Y-*` & 8 `A11Y-AC-*`), `A11Y-OI-004` (physical TalkBack devices & recruitment), `A11Y-OI-005` (iOS VoiceOver parity).
+
+---
+
+### Phase 4.1 — Document 12: System Architecture & Technology Stack (`DOC-12`) — `Draft / Pending Review`
+
+1. **Objective:** Translate `DOC-01` through `DOC-11` into a practical, modular, offline-first, privacy-first System Architecture and Technology Stack specification (`DOC-12`) preserving the Expo SDK 54 baseline and `PD-001`/`PD-002`/`PD-006` governance.
+2. **Scope:** System context, 5-layer application architecture, 11 feature modules (`MOD-ONB`–`MOD-SET`, isolated `MOD-PPG`), 7 Mermaid diagrams, technology stack evaluation, project structure, native device adapters, data flow/state management, offline-first/background execution, 6 build/deployment stages, security/privacy boundaries, 10 ADRs (`ADR-ARCH-001`–`010`), traceability matrix, and 8 open issues (`ARCH-OI-001`–`008`). Documentation-only; no code or dependency changes.
+3. **Dependencies:** `DOC-01`–`DOC-11`, `DECISIONS.md` (`ADR-001`–`004`), `RISK_REGISTER.md` (`RSK-001`–`007`), `package.json`, `app.json`, `tsconfig.json`.
+4. **Documentation tasks:**
+   - Author `README.md` and 14 supporting architecture specifications in `documentation/12-system-architecture/`.
+   - Update `CHANGELOG.md` and `PROJECT_TRACKER.md`.
+5. **Acceptance criteria:** All 15 `DOC-12` files authored in `Draft` status; Expo SDK 54 preserved (`ADR-ARCH-003`); `MOD-PPG` isolated behind `PD-002`; all pending decisions and open issues preserved; zero source/config/dependency files modified.
+6. **Verification:** File-count, Mermaid diagram, module, ADR, traceability, and open-issue verification in `documentation/12-system-architecture/` plus `git status --short` check confirming no source/config files changed.
+7. **Deliverables:** 15 files in `documentation/12-system-architecture/` (`README.md`, `SYSTEM_CONTEXT_AND_ARCHITECTURE.md`, `ARCHITECTURE_DIAGRAMS.md`, `APPLICATION_LAYER_ARCHITECTURE.md`, `MODULE_AND_FEATURE_ARCHITECTURE.md`, `TECHNOLOGY_STACK_EVALUATION.md`, `PROJECT_STRUCTURE_AND_CODE_ORGANIZATION.md`, `NATIVE_DEVICE_INTEGRATION_ARCHITECTURE.md`, `APPLICATION_DATA_FLOW_AND_STATE_MANAGEMENT.md`, `OFFLINE_FIRST_AND_BACKGROUND_EXECUTION.md`, `BUILD_DEPLOYMENT_AND_ENVIRONMENT_ARCHITECTURE.md`, `ARCHITECTURE_SECURITY_AND_PRIVACY_BOUNDARIES.md`, `ARCHITECTURE_DECISION_RECORDS.md`, `ARCHITECTURE_VALIDATION_AND_TRACEABILITY.md`, `ARCHITECTURE_OPEN_ISSUES_AND_DECISIONS.md`).
+8. **Remaining issues:**
+   - `ARCH-OI-001`–`008`, `PD-001`, `PD-002`, `PD-006`, plus unresolved `OI-003`–`010`, `IA-OI-001`–`004`, `WF-OI-001`–`004`, `DES-OI-001`–`006`, and `A11Y-OI-001`–`005`.
+
+---
+
+### Phase 4.2 — Document 13: Database Design & Data Dictionary (`DOC-13`) — `Draft / Pending Review`
+
+1. **Objective:** Produce a complete, internally consistent, offline-first SQLite Database Design and Data Dictionary (`DOC-13`) grounded in `DOC-01`–`DOC-12` and `src/database/schema.ts`.
+2. **Scope:** 16 deliverables in `documentation/13-database-design/` covering database architecture, ER model, proposed SQLite DDL (`9` R1 tables + isolated `pulse_readings`), Data Dictionary, domain data models, indexing & queries, UTC/`local_date` & retention, forward-only migrations, export/wipe recovery, traceability, `ADR-DB-001`–`006`, and `DB-OI-001`–`006`. Documentation-only; no code or dependency changes.
+3. **Dependencies:** `DOC-01`–`DOC-12`, `src/database/index.ts`, `src/database/schema.ts`, `src/types/wellness.ts`.
+4. **Documentation tasks:**
+   - Author `README.md` and 15 supporting database specifications in `documentation/13-database-design/`.
+   - Validate proposed SQLite DDL, constraints, cascades, and queries in an isolated in-memory SQLite database.
+   - Update `CHANGELOG.md` and `PROJECT_TRACKER.md`.
+5. **Acceptance criteria:** All 16 `DOC-13` files authored in `Draft` status; valid SQLite syntax; `pulse_readings` isolated behind `PD-002`; all pending decisions and open issues preserved; zero source/config/dependency files modified.
+6. **Verification:** 16-file deliverable audit + isolated in-memory Python `sqlite3` DDL/constraint/cascade/query validation.
+7. **Deliverables:** `documentation/13-database-design/` (16 files).
+8. **Remaining issues:**
+   - `DB-OI-001`–`006`, `PD-001`, `PD-002`, `PD-006`, and prior open issues (`OI-003`–`010`, `ARCH-OI-001`–`008`).
 
 ---
 
