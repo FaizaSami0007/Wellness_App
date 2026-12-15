@@ -1,7 +1,7 @@
 # Project Tracker
 
 **Project:** Wellness Companion  
-**Current phase:** Phase 4.2 — Document 13: Database Design & Data Dictionary (`DOC-13`)  
+**Current phase:** Phase 4.3 — Document 14: Sensor Processing & Health Algorithms (`DOC-14`)  
 **Product status:** Documentation in progress  
 **Last updated:** 2026-12-15
 
@@ -357,6 +357,22 @@ A phase must not be marked approved merely because its files exist; acceptance c
 7. **Deliverables:** `documentation/13-database-design/` (16 files).
 8. **Remaining issues:**
    - `DB-OI-001`–`006`, `PD-001`, `PD-002`, `PD-006`, and prior open issues (`OI-003`–`010`, `ARCH-OI-001`–`008`).
+
+---
+
+### Phase 4.3 — Document 14: Sensor Processing & Health Algorithms (`DOC-14`) — `Draft / Pending Review`
+
+1. **Objective:** Create a scientifically cautious, technically detailed Sensor Processing & Health Algorithms specification (`DOC-14`) covering R1 step/wellness algorithms and conditional validation-gated PPG (`PD-002`).
+2. **Scope:** 16 deliverables in `documentation/14-sensor-processing/` (`DOC14-01`–`DOC14-16`). Documentation-only; no sensor/PPG implementation, no dependency/SDK changes.
+3. **Dependencies:** `DOC-01`–`DOC-13`, `modules/step-sensors/README.md`, `modules/ppg-camera/README.md`, Android Developers & PubMed/PMC references.
+4. **Documentation tasks:**
+   - Author `README.md` (`DOC14-01`) and 15 supporting specifications (`DOC14-02`–`DOC14-16`).
+   - Update `CHANGELOG.md` and `PROJECT_TRACKER.md`.
+5. **Acceptance criteria:** All 16 `DOC-14` files authored in `Draft` status; PPG isolated & gated (`PD-002`, `OI-007`); zero raw frames persisted; all tests marked `Not Tested`; Expo SDK 54 preserved; zero source/config/dependency files modified.
+6. **Verification:** 16-file deliverable, `Draft`-status, Mermaid, ADR, open-issue, and `git status` audit.
+7. **Deliverables:** `documentation/14-sensor-processing/` (16 files).
+8. **Remaining issues:**
+   - `SEN-OI-001`–`006`, `PD-001`, `PD-002`, `PD-006`, and prior open issues (`OI-003`–`010`, `ARCH-OI-001`–`008`, `DB-OI-001`–`006`).
 
 ---
 
