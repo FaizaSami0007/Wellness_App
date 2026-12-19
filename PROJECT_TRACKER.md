@@ -1,9 +1,9 @@
 # Project Tracker
 
 **Project:** Wellness Companion  
-**Current phase:** Phase 7.1 — Product Governance & Decision Resolution (`DOC-19`)  
-**Product status:** Group 1 Baseline Approved (`2026-12-16`) — Ready for Stage 1 Implementation & Feasibility Prototype  
-**Last updated:** 2026-12-16
+**Current phase:** Phase 8.0 — Engineering Foundation: Step Counter Feasibility Prototype (`DOC-20`)  
+**Product status:** Feasibility Prototype Implemented (`PARTIAL PASS` — Android SDK & physical device verification pending)  
+**Last updated:** 2026-12-19
 
 ---
 
@@ -458,6 +458,22 @@ A phase must not be marked approved merely because its files exist; acceptance c
    - **Approved (`2026-12-16`):** `PD-001`, `PD-002`, `OI-003`, `OI-005`, `ARCH-OI-002`, `DES-OI-002`.
    - **Remaining Pre-Test / Pre-Release Decisions:** `OI-006` (export format), `OI-008` (device matrix), `OI-010` (R1 symptoms), `PD-006` (commercial name & package ID), `SEC-OI-003`–`006`, `OI-007` (PPG validation).
    - **Next Authorized Activity:** Stage 1 Engineering Foundation (`DOC18-06`) & First Feasibility Prototype (`DOC18-07`), awaiting user go-ahead.
+
+---
+
+### Phase 8.0 — Engineering Foundation: Step Counter Feasibility Prototype (`DOC-20`) — `PARTIAL PASS`
+
+1. **Objective:** Prove Expo SDK `54` custom Android native module integration with `Sensor.TYPE_STEP_COUNTER` and `ACTIVITY_RECOGNITION` (API 29+).
+2. **Scope:** Isolated `modules/step-sensors/` Kotlin module, `src/domain/stepProbe.ts`, `src/platform/stepSensorsAdapter.ts`, `app/step-probe.tsx`, `tests/unit/stepProbe.test.ts`, and 6 prototype docs in `documentation/20-step-counter-feasibility-prototype/`. Stage 1 full app foundation and daily step engine remain unimplemented.
+3. **Dependencies:** Approved Group 1 decisions (`OI-003`, `ARCH-OI-002`, `DES-OI-002`), Expo SDK `54`, `expo-modules-core@3.0.30`.
+4. **Tasks:**
+   - Implemented Kotlin `StepSensorsModule.kt`, TS adapter, `stepProbe.ts`, `app/step-probe.tsx`, and `stepProbe.test.ts`.
+   - Documented architecture, build prerequisites, and `Not Tested` physical matrix (`DOC-20`).
+5. **Acceptance criteria:** `tsc`, `eslint`, `jest` (`8/8`), `expo config`, and `expo install --check` pass; physical `STEP-P01`–`P14` pending Android SDK & connected phone.
+6. **Verification:** Automated JS/TS/Expo checks passed (`2026-12-19`); Android Gradle build & physical tests `Not Tested` (missing Android Studio/SDK/`adb`).
+7. **Deliverables:** `modules/step-sensors/*`, `src/domain/stepProbe.ts`, `src/platform/stepSensorsAdapter.ts`, `app/step-probe.tsx`, `tests/unit/stepProbe.test.ts`, `documentation/20-step-counter-feasibility-prototype/` (6 files).
+8. **Remaining issues:**
+   - Install Android Studio / Android SDK / `adb` (or configure EAS Dev Build) and execute `STEP-P01`–`P14` on a physical Android device (API 29+).
 
 ---
 
